@@ -1,0 +1,7 @@
+opencv-python>=4.8.0
+pygetwindow>=0.0.9
+psutil>=5.9.0
+pynput>=1.7.6
+pygame>=2.5.0
+pyserial>=3.5
+Pillow>=10.0.0
